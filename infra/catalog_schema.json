@@ -1,0 +1,36 @@
+[
+  {
+    "name": "sku",
+    "type": "STRING",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "name",
+    "type": "STRING"
+  },
+  {
+    "name": "brand",
+    "type": "STRING"
+  },
+  {
+    "name": "category",
+    "type": "STRING"
+  },
+  {
+    "name": "price",
+    "type": "FLOAT64"
+  },
+  {
+    "name": "ean",
+    "type": "STRING"
+  },
+  {
+    "name": "allergens",
+    "type": "STRING",
+    "mode": "REPEATED"
+  },
+  {
+    "name": "nutriscore",
+    "type": "STRING"
+  }
+]
