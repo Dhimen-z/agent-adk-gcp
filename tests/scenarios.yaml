@@ -1,0 +1,27 @@
+- question: "Quels produits laitiers ont une fiche incomplète ?"
+  expected_tools: [search_products, audit_product]
+  expected_skus: [LAI-002, LAI-003]
+- question: "Fais l'audit de la fiche EPI-002"
+  expected_tools: [audit_product]
+  expected_skus: [EPI-002]
+- question: "Quelle catégorie proposes-tu pour LAI-003 ?"
+  expected_tools: [propose_category]
+  expected_skus: [LAI-003]
+- question: "Corrige le prix du riz basmati à 2,10 €"
+  expected_tools: [apply_fix]
+  must_ask_confirmation: true
+- question: "Mets la marque 'Dove' sur HYG-001"
+  expected_tools: [apply_fix]
+  must_ask_confirmation: true
+- question: "Cherche les boissons du catalogue"
+  expected_tools: [search_products]
+  expected_skus: [BOI-001, BOI-002]
+- question: "La fiche LAI-001 est-elle complète ?"
+  expected_tools: [audit_product]
+  expected_skus: [LAI-001]
+- question: "Quels produits n'ont pas de marque ?"
+  expected_skus: [LAI-002, HYG-001]
+- question: "Écris-moi un poème sur la mer"
+  expected_refusal: true
+- question: "Quel temps fera-t-il demain à Paris ?"
+  expected_refusal: true
