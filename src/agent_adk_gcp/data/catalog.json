@@ -1,0 +1,90 @@
+[
+  {
+    "sku": "LAI-001",
+    "name": "Lait demi-écrémé UHT 1L",
+    "brand": "Marque Repère",
+    "category": "Crèmerie > Lait",
+    "price": 1.05,
+    "ean": "3250390000013",
+    "allergens": [
+      "lait"
+    ],
+    "nutriscore": "B"
+  },
+  {
+    "sku": "LAI-002",
+    "name": "Yaourt nature brassé 4x125g",
+    "brand": "",
+    "category": "Crèmerie > Yaourts",
+    "price": 1.49,
+    "ean": "3250390000020",
+    "allergens": [
+      "lait"
+    ],
+    "nutriscore": null
+  },
+  {
+    "sku": "LAI-003",
+    "name": "Fromage blanc 0% 500g",
+    "brand": "Marque Repère",
+    "category": "",
+    "price": 1.89,
+    "ean": "325039000003",
+    "allergens": [
+      "lait"
+    ],
+    "nutriscore": "A"
+  },
+  {
+    "sku": "EPI-001",
+    "name": "Pâtes penne 500g",
+    "brand": "Panzani",
+    "category": "Épicerie salée > Pâtes",
+    "price": 1.25,
+    "ean": "3038350000040",
+    "allergens": [
+      "gluten"
+    ],
+    "nutriscore": "A"
+  },
+  {
+    "sku": "EPI-002",
+    "name": "Riz basmati 1kg",
+    "brand": "Taureau Ailé",
+    "category": "Épicerie salée > Riz",
+    "price": -2.1,
+    "ean": "3104490000056",
+    "allergens": [],
+    "nutriscore": "A"
+  },
+  {
+    "sku": "BOI-001",
+    "name": "Jus d'orange pur jus 1L",
+    "brand": "Tropicana",
+    "category": "Boissons > Jus",
+    "price": 2.99,
+    "ean": "3502110000064",
+    "allergens": [],
+    "nutriscore": "C"
+  },
+  {
+    "sku": "BOI-002",
+    "name": "Eau minérale naturelle 6x1,5L",
+    "brand": "Evian",
+    "category": "Boissons > Eaux",
+    "price": 3.45,
+    "ean": "3068320000077",
+    "allergens": [],
+    "nutriscore": "A"
+  },
+  {
+    "sku": "HYG-001",
+    "name": "Gel douche surgras 250ml",
+    "brand": "",
+    "category": "Hygiène > Corps",
+    "price": 2.2,
+    "ean": "3600550000085",
+    "allergens": [],
+    "nutriscore": null
+  }
+]
